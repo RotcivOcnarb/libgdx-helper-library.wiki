@@ -71,7 +71,7 @@ You can also set the Gravity with
 ```java
 setGravity(Vector2 gravity);
 ```
-Now lets add some interactiviy in the game. Currently there are 2 Player Classes, ```PlatformPlayer``` and ```TopDownPlayer```, both are GameObjects that has built in player logic, like simple movement, and for the Platform Player, simple jump logic. Because they are abstract classes, if you want to create a player, you need to create another class that inherits one of those classes. Let's begin with a simple Platform player.
+Now lets add some interactivity in the game. Currently there are 2 Player Classes, ```PlatformPlayer``` and ```TopDownPlayer```, both are GameObjects that has built in player logic, like simple movement, and for the Platform Player, simple jump logic. Because they are abstract classes, if you want to create a player, you need to create another class that inherits one of those classes. Let's begin with a simple Platform player.
 
 First create a class called ```MyPlayer``` (or any other name you like). I will create this class in the ```test``` package, for organization purposes. Add the ```extends PlatformPlayer``` code on the class declaration, and implement constructors and abstract methods (use the constructor that takes the 2 Vector2 parameters).
 
@@ -114,7 +114,7 @@ public class StateOne extends State{
 		enablePhysics(new StateOneListener(this));
 		setGravity(new Vector2(0, -20));
 	
-		player = new MyPlayer(new ObjectInfo(this, 0, 1f), Position.CENTER.cpy().);
+		player = new MyPlayer(new ObjectInfo(this, 0, 1f), Position.CENTER);
 	}
 
 	public void render(SpriteBatch sb) {
