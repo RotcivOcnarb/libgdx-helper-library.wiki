@@ -225,4 +225,4 @@ You can also call those methods inside the ```MyPlayer``` class, to make things 
 Now you have a basic player movement!
 The next steps is understanding more deeply how Physics can be used and how to integrate Tiled maps in your game!
 
-You can continue following the tutorials for Tiled and Physics
+You can continue following the tutorials for [Tiled](https://github.com/RotcivOcnarb/libgdx-helper-library/wiki/Tiled-Integration) and [Physics](https://github.com/RotcivOcnarb/libgdx-helper-library/wiki/Physics)
