@@ -114,7 +114,7 @@ public class StateOne extends State{
 		enablePhysics(new StateOneListener(this));
 		setGravity(new Vector2(0, -20));
 	
-		player = new MyPlayer(new ObjectInfo(this, 0, 1f), Position.CENTER);
+		player = new MyPlayer(new ObjectInfo(this, 0, 1f), Position.CENTER, new Vector2(30, 40));
 	}
 
 	public void render(SpriteBatch sb) {
@@ -141,12 +141,12 @@ The ```ObjectInfo``` parameter is simply a structure that gives information abou
 
 * ```float scale``` this is mainly for Tiled own management, because we are not using Tiled for now, it is irrelevant, you can simply pass 1 to it
 
-The next two parameters, is simply the Position and Size of the player.
+The next two parameters, are simply the Position and Size of the player.
 A lot of times i see myself using positions like:
 
 ```new Vector2(Gdx.graphics.getWidth()/2f, Gdx.graphics.getHeigth()/2f)```
 
-wich is simply the way of describing "the center of the screen". That's why i create a few static Vectors to faster the process. When i call ```Position.CENTER```, its just this vector above. There are other premade vectors too, like ```Position.CENTERX```, ```Position.CENTERY```, ```Size.SCREEN```, ```Size.HALFWIDTH``` and others.
+wich is simply the way of describing "the center of the screen". That's why i create a few static Vectors to fasten the process. When i call ```Position.CENTER```, its just this vector above. There are other premade vectors too, like ```Position.CENTERX```, ```Position.CENTERY```, ```Size.SCREEN```, ```Size.HALFWIDTH``` and others.
 
 Now the last thing you need to do to put the player in the game is call this function:
 
@@ -159,7 +159,7 @@ If you run the game, the player should fall from the center of the screen.
 Let's put a platform so he can stand on.
 
 I made a lot of Physics helper classes to, so you don't need to create all those lines of code to make a BodyDef, and PolygonShape and stuff.
-A rectangular static body can me simply added in the game with:
+A rectangular static body can be simply added in the game with:
 
 ```addStaticRectangleBody(Position.CENTERX, Size.WIDTH.cpy().add(0, 100));```
 
